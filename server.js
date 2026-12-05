@@ -30,7 +30,8 @@ const MODEL_MAPPING = {
   'deepseek': 'deepseek-ai/deepseek-v4.1-flash',
   'zai-flash': 'z-ai/glm-5.3-flash',
   'mistral': 'mistralai/mistral-large-4-1t-a52b',
-  'Kimi': 'moonshotai/kimi-k3.1-pro'
+  'Kimi': 'moonshotai/kimi-k3.1-pro',
+  'Inkling': 'thinkingmachines/inkling-2-small'
 };
 
 // Health check endpoint
